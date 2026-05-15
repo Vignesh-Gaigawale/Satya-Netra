@@ -1,0 +1,42 @@
+[
+  {
+    "platform": "twitter",
+    "external_id": "tw-1001",
+    "author_id": "acct-01",
+    "author_name": "northern_signal",
+    "text": "Breaking! यह खबर तुरंत शेयर करो #ElectionWatch #Viral",
+    "created_at": "2026-04-29T10:00:00+00:00"
+  },
+  {
+    "platform": "twitter",
+    "external_id": "tw-1002",
+    "author_id": "acct-02",
+    "author_name": "fast_updates",
+    "text": "यह खबर तुरंत शेयर करो, मीडिया छुपा रही है #ElectionWatch #Viral",
+    "created_at": "2026-04-29T10:05:00+00:00"
+  },
+  {
+    "platform": "instagram",
+    "external_id": "ig-2001",
+    "author_id": "gram-07",
+    "author_name": "city_watch",
+    "text": "Fake video spreading panic in Mumbai #FactCheck #Mumbai",
+    "created_at": "2026-04-29T10:08:00+00:00"
+  },
+  {
+    "platform": "twitter",
+    "external_id": "tw-1003",
+    "author_id": "acct-03",
+    "author_name": "kolkata_feed",
+    "text": "বাংলা সংবাদ নিয়ে গুজব ছড়াচ্ছে #Kolkata #FactCheck",
+    "created_at": "2026-04-29T10:11:00+00:00"
+  },
+  {
+    "platform": "instagram",
+    "external_id": "ig-2002",
+    "author_id": "gram-08",
+    "author_name": "tamil_alerts",
+    "text": "அவசரம் இந்த செய்தியை பகிரவும் #TamilNadu #Alert",
+    "created_at": "2026-04-29T10:12:00+00:00"
+  }
+]
